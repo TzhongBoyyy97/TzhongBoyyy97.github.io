@@ -12,9 +12,14 @@ Welcome to my page! This is Tianzhong Lan, a fourth-year Ph.D. candidate in the 
 
 My research interests include **Computer Vision** and **Medical Image Analysis**, particularly **Label-efficient Learning** for **Cross-Domain Tumor Diagnosis**. I am interested in developing a unified framework for tumor detection and segmentation to enhance its generalizability across diverse data distributions. Welcome to exchange advice!
 
-Hobbies
-======
-Daily, I enjoy sports, including fitness, swimming, and badminton; I love symphonic and pop music. When I have sufficient time, traveling afar to discover beautiful scenery is my favorite thing - embracing the saying "read ten thousand books, travel ten thousand miles."
+# News 
+- [Jun. 2026] [WCC4MS](https://eccv.ecva.net/virtual/2026/poster/3143) is accepted to ECCV 2026!   
+- [Nov. 2025] [GeoCoBox](https://ojs.aaai.org/index.php/AAAI/article/view/37503) is accepted to AAAI 2026 as Oral!
+- [Nov. 2025] Honored to serve as a Session Chair for ACM MM 2025.
+- [Jul. 2025] So happy to start my Joint Ph.D. journey at A*STAR!
+- [Jul. 2025] [LooBox](https://dl.acm.org/doi/abs/10.1145/3746027.3755283) is accepted to ACM MM 2025!
+- [Jun. 2025] [DreamNet](https://link.springer.com/chapter/10.1007/978-3-032-04978-0_15) is accepted to MICCAI 2025!
+- [May 2025] I have received the CSC scholarship. I am looking forward to starting my Joint Ph.D. journey in July 2025 under the supervision of Dr. Xulei Yang and Dr. Feng Yang!
 
 Acknowledgment
 ------
