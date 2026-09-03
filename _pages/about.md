@@ -10,7 +10,7 @@ redirect_from:
 
 Welcome to my page! This is Tianzhong Lan, a fourth-year Ph.D. candidate in the College of Computer Science, Sichuan University, under the supervision of Prof. [Zhang Yi](http://www.machineilab.org/users/zhangyi/index.html) and Prof. [Min Zhu](https://scuvis.org/zhumin/). I have been awarded the Chinese CSC scholarship to pursue research at the A*STAR in Singapore from July 2025 to July 2026, under the supervision of Principal Scientists [Xulei Yang](https://dawdleryang.github.io) and [Feng Yang](https://scholar.google.com/citations?user=i-UD9l4AAAAJ&hl=zh-CN&oi=ao).
 
-My research interests include **Computer Vision** and **Medical Image Analysis**, particularly **Label-efficient Learning** for **Cross-Domain Tumor Diagnosis**. I am interested in developing a unified framework for tumor detection and segmentation to enhance its generalizability across diverse data distributions. Welcome to exchange advice!
+My long-term goal is to build AI-assisted diagnostic workflows that radiologists genuinely need and can trust. I currently focus on **trustworthy medical image-to-report generation**, grounding each finding in lesion-level visual evidence to make AI-generated reports traceable, verifiable, and correctable. Welcome to exchange advice!
 
 # News 
 - [Jun. 2026] [WCC4MS](https://eccv.ecva.net/virtual/2026/poster/3143) is accepted to ECCV 2026!   
