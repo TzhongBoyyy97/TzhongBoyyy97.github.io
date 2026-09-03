@@ -19,7 +19,7 @@ My long-term goal is to build AI-assisted diagnostic workflows that radiologists
 - [Jul. 2025] So happy to start my Joint Ph.D. journey at A*STAR!
 - [Jul. 2025] [LooBox](https://dl.acm.org/doi/abs/10.1145/3746027.3755283) is accepted to ACM MM 2025!
 - [Jun. 2025] [DreamNet](https://link.springer.com/chapter/10.1007/978-3-032-04978-0_15) is accepted to MICCAI 2025!
-- [May 2025] I have received the CSC scholarship. I am looking forward to starting my Joint Ph.D. journey in July 2025 under the supervision of Dr. Xulei Yang and Dr. Feng Yang!
+- [May 2025] I have received the CSC scholarship. I am looking forward to starting my Joint Ph.D. journey in July 2025!
 
 Acknowledgment
 ------
