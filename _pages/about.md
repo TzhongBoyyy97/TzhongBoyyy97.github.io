@@ -10,7 +10,7 @@ redirect_from:
 
 I am Tianzhong Lan, a researcher in medical image analysis and multimodal learning. I received my Ph.D. in Computer Science from Sichuan University in December 2026, advised by Prof. [Zhang Yi](http://www.machineilab.org/users/zhangyi/index.html) and Prof. [Min Zhu](https://scuvis.org/zhumin/). From July 2025 to July 2026, I was a visiting Ph.D. student at A*STAR, Singapore, working with Principal Scientists [Xulei Yang](https://dawdleryang.github.io) and [Feng Yang](https://scholar.google.com/citations?user=i-UD9l4AAAAJ&hl=zh-CN&oi=ao).
 
-My long-term goal is to build AI-assisted diagnostic workflows that radiologists genuinely need and can trust. I am currently interested in **trustworthy medical image-to-report generation**, particularly how to ground individual findings in volumetric visual evidence and reliably associate them with their corresponding locations, appearances, and measurements.
+My long-term goal is to build CAD workflows that radiologists genuinely need and can trust. I am currently interested in **trustworthy medical image-to-report generation**, particularly how to ground individual findings in volumetric visual evidence and reliably associate them with their corresponding locations, appearances, and measurements.
 
 # News 
 - [Dec. 2026] 🎓 I received my Ph.D. in Computer Science from Sichuan University!
