@@ -13,7 +13,7 @@ Please find my CV here: [English Version](https://tzhongboyyy97.github.io/files/
 
 # Education
 
-- College of Computer Science, Sichuan University, 2026 (Expected)  
+- College of Computer Science, Sichuan University, 2026  
 Ph.D. in Computer Science and Technology
 - College of Computer Science, Sichuan University, 2022  
 M.S. in Software Engineering
